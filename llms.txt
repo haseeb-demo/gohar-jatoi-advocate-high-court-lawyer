@@ -1,0 +1,9 @@
+# /Gohar Jatoi | Advocate High Court | Lawyer/
+
+Canonical Origin: https://haseeb-demo.github.io/gohar-jatoi-advocate-high-court-lawyer
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/gohar-jatoi-advocate-high-court-lawyer/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/gohar-jatoi-advocate-high-court-lawyer/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/gohar-jatoi-advocate-high-court-lawyer/robots.txt): Crawler rules and permissions.
